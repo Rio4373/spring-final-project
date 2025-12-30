@@ -108,4 +108,5 @@ curl -i -X POST http://localhost:8080/api/booking \
 # история броней пользователя
 curl -s -H "Authorization: Bearer $TOKEN" http://localhost:8080/api/bookings
 ```
-
+## Вывод
+Задание выполнено полностью. Небольшие трудности были с гейтвеем.
