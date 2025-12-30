@@ -1,0 +1,5 @@
+com/example/gateway/filter/ReleaseBlockFilter.class
+com/example/gateway/filter/CorrelationFilter.class
+com/example/gateway/config/GatewayJwtProperties.class
+com/example/gateway/GatewayApplication.class
+com/example/gateway/config/SecurityConfig.class

@@ -1,0 +1,5 @@
+/Users/maratbagautdinov/Desktop/sping-final-project/api-gateway/src/main/java/com/example/gateway/filter/ReleaseBlockFilter.java
+/Users/maratbagautdinov/Desktop/sping-final-project/api-gateway/src/main/java/com/example/gateway/GatewayApplication.java
+/Users/maratbagautdinov/Desktop/sping-final-project/api-gateway/src/main/java/com/example/gateway/config/GatewayJwtProperties.java
+/Users/maratbagautdinov/Desktop/sping-final-project/api-gateway/src/main/java/com/example/gateway/filter/CorrelationFilter.java
+/Users/maratbagautdinov/Desktop/sping-final-project/api-gateway/src/main/java/com/example/gateway/config/SecurityConfig.java
